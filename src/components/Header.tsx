@@ -5,7 +5,7 @@ import {
   StyleSheet,
 } from 'react-native';
 
-// Fejrész komponens
+
 const Header: React.FC = () => {
   return (
     <View style={styles.header}>

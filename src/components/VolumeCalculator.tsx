@@ -5,14 +5,14 @@ import {
   StyleSheet,
 } from 'react-native';
 
-// Külön komponens a térfogat számításához
+
 interface VolumeCalculatorProps {
   radius: number;
   height: number;
 }
 
 const VolumeCalculator: React.FC<VolumeCalculatorProps> = ({ radius, height }: VolumeCalculatorProps) => {
-  // Térfogat képlet: V = π * r² * h
+  
   const pi = Math.PI;
   const volume = pi * Math.pow(radius, 2) * height;
 

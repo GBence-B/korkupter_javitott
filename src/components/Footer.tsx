@@ -5,7 +5,7 @@ import {
   StyleSheet,
 } from 'react-native';
 
-// Lábrész komponens
+
 const Footer: React.FC = () => {
   return (
     <View style={styles.footer}>
